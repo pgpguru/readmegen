@@ -1,40 +1,47 @@
-# Node.js Challenge: Professional README Generator
+# Professional README Generator
 
+This command-line application asks questions about your project. Then it writes a complete `README.md` file from your answers.
 
+> **Context:** I made this project in 2021 as homework for the Columbia Engineering Full Stack Web Development Boot Camp (Unit 09). The boot camp supplied the assignment and some starter code. I do not maintain this project. For my current work, see [pgpguru.github.io](https://pgpguru.github.io/).
 
-### Screenshot
-<img src = "demo/demo.gif" alt = "generator preview">
+![Example of the generator in a terminal](demo/code.PNG)
 
-### Link to Demo
-https://drive.google.com/file/d/1zDcnmO8Lpp_u4JjIjc_mEbYuVT9fWe-3/view
+## Functions
 
-### What User Asked
-```
-AS A developer
-I WANT a README generator
-SO THAT I can quickly create a professional README for a new project
-```
-### Accepted Criteria
-```
-GIVEN a command-line application that accepts user input
-WHEN I am prompted for information about my application repository
-THEN a high-quality, professional README.md is generated with the title of my project and sections entitled Description, Table of Contents, Installation, Usage, License, Contributing, Tests, and Questions
-WHEN I enter my project title
-THEN this is displayed as the title of the README
-WHEN I enter a description, installation instructions, usage information, contribution guidelines, and test instructions
-THEN this information is added to the sections of the README entitled Description, Installation, Usage, Contributing, and Tests
-WHEN I choose a license for my application from a list of options
-THEN a badge for that license is added near the top of the README and a notice is added to the section of the README entitled License that explains which license the application is covered under
-WHEN I enter my GitHub username
-THEN this is added to the section of the README entitled Questions, with a link to my GitHub profile
-WHEN I enter my email address
-THEN this is added to the section of the README entitled Questions, with instructions on how to reach me with additional questions
-WHEN I click on the links in the Table of Contents
-THEN I am taken to the corresponding section of the README
-```
+- Asks for the title, description, installation, usage, license, contribution and test information.
+- Adds a license badge and a table of contents.
+- Writes the result to a new `README.md` file. An example is in [`sample/README.md`](sample/README.md).
 
+## Technology
 
-### Application Contents/Description
-``
-Given passed down starter code, I've refactored a simple README.md Generator application that allows a user to place their data into a README.md template. I have done this by creating multiple JavaScript files that are linked to each other mainly using node.js and using inquirer and util packages to dynamically create the template.
-``
+| Part | Technology |
+| --- | --- |
+| Runtime | Node.js |
+| Questions | Inquirer 7 |
+| Files | Node.js `fs` module |
+
+## Install
+
+1. Install [Node.js](https://nodejs.org/) 16. This project uses packages from 2021. Later Node.js versions can show errors.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/pgpguru/readmegen.git
+   ```
+3. Go to the project folder:
+   ```bash
+   cd readmegen
+   ```
+4. Install the dependencies:
+   ```bash
+   npm install
+   ```
+
+## Use the application
+
+1. Start the application:
+   ```bash
+   npm start
+   ```
+2. Answer each question in the terminal.
+3. Open the new `README.md` file in the project folder.
+

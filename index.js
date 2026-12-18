@@ -4,7 +4,7 @@ const fs = require("fs");
 const util = require("util");
 
 // Links questions to README template
-const ReadMeTemplate = require("\/src/ReadMeTemplate");
+const ReadMeTemplate = require("./src/ReadMeTemplate");
 
 // TODO: Create a function to write README file
 const createFile = util.promisify(fs.writeFile);
